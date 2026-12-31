@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore thoughtfully selected everyday essentials at Nook & Co, a demo online store.">
+    <title>Nook & Co. — Everyday essentials</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="./" aria-label="Nook and Co home">nook<span>&</span>co.</a>
+            <nav aria-label="Main navigation">
+                <a href="#shop">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <div class="search-wrap">
+                <label class="sr-only" for="search">Search products</label>
+                <span aria-hidden="true">⌕</span>
+                <input type="search" id="search" placeholder="Search essentials...">
+            </div>
+            <button class="bag-button" id="open-cart" type="button">Bag <span id="cart-count">0</span></button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">THOUGHTFULLY CHOSEN</p>
+                <h1>Little things.<br>Better <em>days.</em></h1>
+                <p>Discover everyday essentials that make life a little more considered.</p>
+                <a href="#shop" class="primary-button">Explore the collection</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/headphones.jpg" alt="Cream wireless headphones in a minimal studio setting">
+                <div class="hero-product">
+                    <div><strong>Studio Wireless Headphones</strong><span>Sound, simplified.</span></div>
+                    <button class="circle-button" type="button" id="hero-add" aria-label="Add Studio Wireless Headphones to bag">+</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="shop" aria-labelledby="shop-title" class="shop">
+            <div class="shop-heading">
+                <div><h2 id="shop-title">Find your everyday favourites.</h2><p id="product-count" aria-live="polite"></p></div>
+                <div class="sort-wrap">
+                    <label for="sort">Sort by</label>
+                    <select id="sort">
+                        <option value="featured">Featured</option>
+                        <option value="price-asc">Price: low to high</option>
+                        <option value="price-desc">Price: high to low</option>
+                        <option value="name">Name: A–Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="categories" class="categories" aria-label="Product categories"></div>
+            <div id="product-grid" class="product-grid"></div>
+            <div id="empty-products" class="empty-products" hidden>
+                <h3>No products found.</h3>
+                <p>Try a different search or category.</p>
+                <button id="clear-filters" class="outline-button">Clear filters</button>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div><span class="eyebrow">ABOUT THIS STORE</span><h2>Everyday shopping, made simple.</h2></div>
+            <p>Nook & Co. is a demo storefront built with HTML, CSS and vanilla JavaScript. Browse the catalogue, filter products and try the shopping bag — no sign-in or payment required.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner"><a class="logo" href="./">nook<span>&</span>co.</a><p>Demo storefront · Built with care.</p><a href="#shop">Back to shop</a></div>
+    </footer>
+
+    <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+        <div class="cart-header">
+            <div><h2 id="cart-title">Your bag</h2><p id="cart-summary"></p></div>
+            <button id="close-cart" class="icon-button" aria-label="Close bag">×</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div id="empty-cart" class="empty-cart" hidden>
+            <h3>Your bag is empty.</h3><p>Find something you love in the collection.</p>
+            <button id="continue-shopping" class="primary-button">Continue shopping</button>
+        </div>
+        <div id="cart-footer" class="cart-footer" hidden>
+            <div class="subtotal"><span>Subtotal</span><strong id="cart-total">₹0</strong></div>
+            <p class="cart-disclaimer">Demo only. No real payments or orders.</p>
+            <button id="checkout" class="primary-button checkout-button">Demo checkout</button>
+            <p id="checkout-message" class="checkout-message" role="status" hidden>Your demo bag is ready! No payment has been collected.</p>
+        </div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
