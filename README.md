@@ -2,8 +2,8 @@
 
 A front-end e-commerce learning project built with plain HTML, CSS and JavaScript. It uses its own fictional branding, generated product imagery and sample prices.
 
-## Run locally
-Extract the ZIP into a folder. Open `index.html` in a modern browser, or open the folder in VS Code and use Live Server. No npm installation or API keys are needed. A local server is recommended for consistent localStorage behaviour.
+##Live Demo
+https://mek613.github.io/nook-ecommerce/
 
 ## Features
 - Product catalogue with nine sample products
