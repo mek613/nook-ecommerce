@@ -2,7 +2,7 @@
 
 A front-end e-commerce learning project built with plain HTML, CSS and JavaScript. It uses its own fictional branding, generated product imagery and sample prices.
 
-##Live Demo
+## Live Demo
 https://mek613.github.io/nook-ecommerce/
 
 ## Features
